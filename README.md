@@ -15,4 +15,4 @@ Curious on how create a GitHub page? Here are the steps that I did:
 6. Select the branch that you want to display then hit "Save".
 7. Check out if your GitHub page is live by going to the URL "https://[username].github.io/[repository-name]/"
 
-My key takeaways from this exercise
+My key takeaways from this exercise is that web programming needs meticulous attention to detail and it is very satisfying to see your code come to life as a website :D.
